@@ -26,7 +26,6 @@
 | 11/10/2026 | Semaine missionnaire (→ 18/10) | ics |
 | 11/10/2026 | Éveil à la Foi | ics |
 | 14/10/2026 | Catéchisme | ics |
-| 18/10/2026 | Concert | ics |
 | 20/10/2026 | Père Pascal en Côte d'Ivoire (→ 20/11) | ics |
 | 23/10/2026 | Casa | ics |
 | 31/10/2026 | Messe pour les défunts | ics |
@@ -41,28 +40,39 @@
 | 07/11/2026 | V & V | ics |
 | 09/11/2026 | Journée Paroisse (→ 10/11) | ics |
 | 11/11/2026 | Armistice 1918 | officiel |
+| 11/11/2026 | Catéchisme | ics |
 | 11/11/2026 | Éveil à la Foi | ics |
 | 14/11/2026 | Formation accompagnateurs | ics |
 | 14/11/2026 | WE Couples Miss. (→ 15/11) | ics |
 | 17/11/2026 | Équipe pilote | ics |
 | 19/11/2026 | Conseil presbytéral | ics |
 | 22/11/2026 | Christ Roi | officiel |
+| 25/11/2026 | Aumônerie | ics |
+| 25/11/2026 | Catéchisme | ics |
 | 27/11/2026 | Casa | ics |
 | 28/11/2026 | CMP avec Chartres 2040 | ics |
 | 28/11/2026 | Messe pour les défunts | ics |
 | 29/11/2026 | 1er dim. de l'Avent | officiel |
+| 04/12/2026 | Eglise du Christ Vivant | ics |
 | 04/12/2026 | Nuit d'adoration | ics |
 | 05/12/2026 | Catéchuménat | ics |
 | 06/12/2026 | 2e dim. de l'Avent | officiel |
+| 06/12/2026 | Eglise du Christ Vivant | ics |
 | 08/12/2026 | Soirée réconciliation | ics |
+| 09/12/2026 | Aumônerie | ics |
+| 09/12/2026 | Catéchisme | ics |
 | 11/12/2026 | Casa | ics |
 | 12/12/2026 | CMP avec Ecole des témoins | ics |
 | 12/12/2026 | WE Frat ccn (→ 13/12) | ics |
 | 13/12/2026 | 3e dim. de l'Avent | officiel |
+| 13/12/2026 | Eglise du Christ Vivant | ics |
 | 13/12/2026 | Éveil à la Foi | ics |
+| 18/12/2026 | Eglise du Christ Vivant | ics |
 | 20/12/2026 | 4e dim. de l'Avent | officiel |
+| 22/12/2026 | Temps d'enseignement sur la fête de Noël | ics |
 | 25/12/2026 | Noël | officiel |
 | 26/12/2026 | Messe pour les défunts | ics |
+| 27/12/2026 | Eglise du Christ Vivant | ics |
 | 01/01/2027 | Jour de l'an | officiel |
 | 01/01/2027 | Nuit d'adoration | ics |
 | 03/01/2027 | Semaine Épiphanie (→ 08/01) | ics |
@@ -70,14 +80,21 @@
 | 09/01/2027 | CMP | ics |
 | 09/01/2027 | Prépa Appel décisif | ics |
 | 10/01/2027 | Éveil à la Foi | ics |
+| 13/01/2027 | Aumônerie | ics |
+| 13/01/2027 | Catéchisme | ics |
 | 23/01/2027 | CMP | ics |
+| 27/01/2027 | Aumônerie | ics |
+| 27/01/2027 | Catéchisme | ics |
 | 28/01/2027 | Prépa Mariage 1 | ics |
 | 30/01/2027 | Messe pour les défunts | ics |
 | 30/01/2027 | WE Engagés ccn (→ 01/02) | ics |
 | 30/01/2027 | WE catéchumènes (→ 31/01) | ics |
 | 05/02/2027 | Nuit d'adoration | ics |
+| 05/02/2027 | Réservation Nitoumbi Peppone (→ 06/02) | ics |
 | 06/02/2027 | CMP | ics |
 | 06/02/2027 | Catéchuménat | ics |
+| 10/02/2027 | Aumônerie | ics |
+| 10/02/2027 | Catéchisme | ics |
 | 10/02/2027 | Cendres | officiel |
 | 14/02/2027 | 1er dim. de Carême | officiel |
 | 14/02/2027 | Appel décisif | ics |
@@ -95,6 +112,8 @@
 | 07/03/2027 | 2ème scrutin | ics |
 | 07/03/2027 | 4e dim. de Carême | officiel |
 | 08/03/2027 | Journée Paroisse (→ 09/03) | ics |
+| 10/03/2027 | Aumônerie | ics |
+| 10/03/2027 | Catéchisme | ics |
 | 11/03/2027 | V & V | ics |
 | 13/03/2027 | CMP | ics |
 | 14/03/2027 | 3ème scrutin | ics |
@@ -107,6 +126,8 @@
 | 21/03/2027 | Semaine Sainte (→ 27/03) | officiel |
 | 23/03/2027 | Messe Chrismale | ics |
 | 23/03/2027 | Rencontre des prêtres | ics |
+| 24/03/2027 | Aumônerie | ics |
+| 24/03/2027 | Catechisme | ics |
 | 25/03/2027 | Jeudi saint | officiel |
 | 26/03/2027 | Vendredi saint | officiel |
 | 27/03/2027 | Catéchuménat | ics |
@@ -116,10 +137,11 @@
 | 29/03/2027 | Lundi de Pâques CCN + Kion + Cana | ics |
 | 02/04/2027 | Nuit d'adoration | ics |
 | 03/04/2027 | V & V | ics |
-| 04/04/2027 | Concert | ics |
 | 04/04/2027 | Divine Miséricorde | ics |
 | 04/04/2027 | J. Sexualité | ics |
 | 05/04/2027 | Annonciation | officiel |
+| 07/04/2027 | Aumônerie | ics |
+| 07/04/2027 | Catéchisme | ics |
 | 10/04/2027 | CMP | ics |
 | 10/04/2027 | Formation Eucharistie | ics |
 | 11/04/2027 | Éveil à la Foi | ics |
@@ -127,6 +149,8 @@
 | 24/04/2027 | Messe pour les défunts | ics |
 | 01/05/2027 | Fête du travail | officiel |
 | 04/05/2027 | CMP | ics |
+| 05/05/2027 | Aumônerie | ics |
+| 05/05/2027 | Catéchisme | ics |
 | 06/05/2027 | Ascension | officiel |
 | 06/05/2027 | WE Ascension (→ 09/05) | ics |
 | 07/05/2027 | Nuit d'adoration | ics |
@@ -138,21 +162,28 @@
 | 15/05/2027 | Pentecôte Miss. ccn (→ 17/05) | ics |
 | 16/05/2027 | Pentecôte | officiel |
 | 17/05/2027 | Lundi de Pentecôte | officiel |
+| 19/05/2027 | Aumônerie | ics |
+| 19/05/2027 | Catéchisme | ics |
 | 20/05/2027 | V & V | ics |
 | 22/05/2027 | CMP | ics |
 | 27/05/2027 | V & V | ics |
-| 29/05/2027 | Concert | ics |
 | 29/05/2027 | Messe pour les défunts | ics |
 | 31/05/2027 | Journée Paroisse (→ 01/06) | ics |
+| 02/06/2027 | Aumônerie | ics |
+| 02/06/2027 | Catéchisme | ics |
 | 04/06/2027 | Nuit d'adoration | ics |
 | 05/06/2027 | Chartres 2040 | ics |
 | 05/06/2027 | V & V | ics |
 | 06/06/2027 | 1ère Communion | ics |
 | 12/06/2027 | CMP | ics |
 | 12/06/2027 | Catéchuménat | ics |
+| 16/06/2027 | Aumônerie | ics |
+| 16/06/2027 | Catéchisme | ics |
 | 19/06/2027 | St Antoine (Tamoul) | ics |
 | 26/06/2027 | Messe pour les défunts | ics |
 | 27/06/2027 | Fête de départ de la paroisse | ics |
+| 30/06/2027 | Aumônerie | ics |
+| 30/06/2027 | Catéchisme | ics |
 | 02/07/2027 | Nuit d'adoration | ics |
 | 03/07/2027 | Repas catéchuménat | ics |
 | 04/07/2027 | Profession de foi | ics |
@@ -192,7 +223,12 @@
 | Messe pour les défunts | 26/09/2026, 31/10/2026, 28/11/2026, 26/12/2026, 30/01/2027, 27/02/2027 … |
 | Reunion Paroissiale Chartres 2040 | 05/11/2026 |
 | Nuit d'adoration | 06/11/2026, 04/12/2026, 01/01/2027, 05/02/2027, 05/03/2027, 02/04/2027 … |
+| Aumônerie | 25/11/2026, 09/12/2026, 13/01/2027, 27/01/2027, 10/02/2027, 10/03/2027 … |
+| Eglise du Christ Vivant | 04/12/2026, 06/12/2026, 13/12/2026, 18/12/2026, 27/12/2026 |
 | Soirée réconciliation | 08/12/2026, 16/03/2027 |
+| Temps d'enseignement sur la fête de Noël | 22/12/2026 |
+| Réservation Nitoumbi Peppone | 05/02/2027 |
+| Catechisme | 24/03/2027 |
 | Fête de départ de la paroisse | 27/06/2027 |
 
 ## 4. Écarts ICS / sources officielles
@@ -200,29 +236,30 @@
 
 ## 5. Jours avec plus de 3 événements (les deux libellés les plus courts regroupés sur une ligne)
 
-- (aucun)
+- 13/12/2026 : WE Frat ccn, Éveil à la Foi
 
 ## 5a. Événement long sans ligne ce jour-là (plus de 3 événements ; sa couleur reprend le lendemain)
 
 - 07/11/2026 : Père Pascal en Côte d'Ivoire
+- 11/11/2026 : Père Pascal en Côte d'Ivoire
 
 ## 5b. Masqués par garde-fou (nom de personne possible : titre jamais écrit)
 
-- (aucun)
+- 24/01/2027
 
 ## 6. Événements ICS exclus par règle
 
 | Règle (raison) | Motif | Nombre |
 |---|---|---|
 | Messe courante (récurrent) | `^(\([^)]*\)\s*)?Messe\s*$` | 279 |
-| Récurrent | `^Adoration` | 179 |
-| Récurrent | `^Chapelet` | 116 |
-| Récurrent | `^Laudes` | 84 |
-| Décision utilisateur 2026-10-09 : jeudi 8h30 St Pantaléon (non précisé) non affiché | `^Autre\s*$` | 42 |
-| Décision utilisateur 2026-10-09 : Prière des mères (lundi) non affichée | `^Temps de pri` | 41 |
-| Décision utilisateur 2026-10-20 : retirée du calendrier (trop fréquente) | `^Journ[ée]e d.adoration` | 38 |
+| Récurrent | `^Chapelet` | 152 |
+| Récurrent | `^Adoration` | 140 |
+| Récurrent | `^Laudes` | 83 |
+| Décision utilisateur 2026-10-09 : jeudi 8h30 St Pantaléon (non précisé) non affiché | `^Autre\s*$` | 41 |
+| Décision utilisateur 2026-10-09 : Prière des mères (lundi) non affichée | `^Temps de pri` | 40 |
+| Décision utilisateur 2026-10-01 : lié à une personne | `^Funérailles` | 39 |
+| Décision utilisateur 2026-10-20 : retirée du calendrier (trop fréquente) | `^Journ[ée]e d.adoration` | 36 |
 | Décision utilisateur 2026-10-20 : retiré du calendrier (revient sur la décision du 2026-10-09) | `^Groupe de pri` | 28 |
-| Décision utilisateur 2026-10-01 : lié à une personne | `^Funérailles` | 15 |
 | Décision utilisateur 2026-10-01 : lié à un couple | `^Mariage de` | 7 |
 | Remplacé par les dates officielles (service-public / Ordo) | `^Fête (de la Toussaint|de l.armistice|du travail|de la victoire|nationale|de l.Assomption)` | 6 |
 | Décision utilisateur 2026-10-20 : baptêmes non affichés (comme les mariages et funérailles) | `^Baptême` | 4 |
@@ -234,4 +271,4 @@
 | Remplacé par l'Ordo CEF | `^Dimanche des Rameaux` | 1 |
 | Remplacé par les dates officielles | `^WE de Pentec` | 1 |
 
-_Événements ICS hors de la saison : 746._
+_Événements ICS hors de la saison : 671._
